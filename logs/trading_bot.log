@@ -1,0 +1,29 @@
+2026-06-11 23:03:21 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: BUY | Quantity: 0.01
+2026-06-11 23:03:21 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: BUY | Quantity: 0.01
+2026-06-11 23:03:21 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: BUY | Quantity: 0.01
+2026-06-11 23:03:21 | DEBUG | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1781199201768, 'signature': 'e5c5403226235eb650c6269edfa9f37aa6feac1e630aef52e629d668b5628e7b'}
+2026-06-11 23:03:21 | DEBUG | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1781199201768, 'signature': 'e5c5403226235eb650c6269edfa9f37aa6feac1e630aef52e629d668b5628e7b'}
+2026-06-11 23:03:21 | DEBUG | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1781199201768, 'signature': 'e5c5403226235eb650c6269edfa9f37aa6feac1e630aef52e629d668b5628e7b'}
+2026-06-11 23:03:22 | ERROR | API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-11 23:03:22 | ERROR | API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-11 23:03:22 | ERROR | API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-11 23:03:22 | ERROR | Order failed with status 401: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-11 23:03:22 | ERROR | Order failed with status 401: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-11 23:03:22 | ERROR | Order failed with status 401: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-12 08:36:11 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: BUY | Quantity: 0.01
+2026-06-12 08:36:11 | DEBUG | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1781233571050, 'signature': '7c02676d2cecc46e16a74f67a4c53563d32f82883b2cd6de73db9cc87979282e'}
+2026-06-12 08:36:12 | ERROR | API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-12 08:36:12 | ERROR | Order failed with status 401: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-12 08:36:13 | INFO | Placing LIMIT order | Symbol: BTCUSDT | Side: SELL | Quantity: 0.01 | Price: 50000
+2026-06-12 08:36:13 | DEBUG | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'timestamp': 1781233573211, 'price': '50000', 'timeInForce': 'GTC', 'signature': '4b4ade8ecbd623e1c4941c858b17fbb85240212bc5cbb6dfc1bb487a47f614d9'}
+2026-06-12 08:36:14 | ERROR | API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-12 08:36:14 | ERROR | Order failed with status 401: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-12 09:10:19 | INFO | Placing MARKET order | Symbol: BTCUSDT | Side: BUY | Quantity: 0.01
+2026-06-12 09:10:19 | DEBUG | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1781235619155, 'signature': '41cb32fed393c4fd1dd2a67efd6ff180311c2a9abec037477f3f65910094347d'}
+2026-06-12 09:10:20 | ERROR | API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-12 09:10:20 | ERROR | Order failed with status 401: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-12 09:10:44 | INFO | Placing LIMIT order | Symbol: BTCUSDT | Side: SELL | Quantity: 0.01 | Price: 50000
+2026-06-12 09:10:44 | DEBUG | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'timestamp': 1781235644004, 'price': '50000', 'timeInForce': 'GTC', 'signature': '8f3e7aee78f20a6c1b9e0458cd9ccc7c58e3098fbb0b4fdb80bfb77e9ff10288'}
+2026-06-12 09:10:45 | ERROR | API error: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-12 09:10:45 | ERROR | Order failed with status 401: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-12 09:11:03 | ERROR | Validation failed: ['Price is required for LIMIT orders']
